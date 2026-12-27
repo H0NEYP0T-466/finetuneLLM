@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1200" height="300" viewBox="0 0 1200 300"><title id="title">FineTuneLLM</title><desc id="desc">Local chat • LoRA fine-tuning. Original stylized product illustration.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d16"/><stop offset="1" stop-color="#254431"/></linearGradient></defs><rect x="1" y="1" width="1198" height="298" rx="26" fill="url(#bg)" stroke="#99f4b2" stroke-opacity=".5" stroke-width="2"/><path d="M680 24v252" stroke="#99f4b2" stroke-opacity=".2" stroke-width="2"/><g font-family="system-ui, sans-serif"><rect x="56" y="63" width="46" height="5" rx="2" fill="#99f4b2"/><text x="116" y="73" fill="#99f4b2" font-size="23" font-weight="700" letter-spacing="1">LLM / ADAPTATION</text><text x="54" y="149" fill="#ffffff" font-size="62" font-weight="740">FineTuneLLM</text><text x="57" y="202" fill="#99f4b2" font-size="29" font-weight="500">Local chat • LoRA fine-tuning</text><g font-family="system-ui,sans-serif"><rect x="727" y="45" width="417" height="210" rx="16" fill="#0e251a" stroke="#7adf9c"/><path d="M727 77h417" stroke="#67a57e"/><circle cx="746" cy="61" r="4" fill="#99f4b2"/><circle cx="760" cy="61" r="4" fill="#ffcc66"/><g font-family="monospace" font-size="18" fill="#b7f6c9"><text x="751" y="106">&gt; local model</text><text x="751" y="139">&gt; custom dataset</text><text x="751" y="172">&gt; LoRA adapter</text></g><g transform="translate(1004 124)" fill="#205b39" stroke="#99f4b2"><rect width="100" height="100" rx="8"/><path d="M0 25h100M0 50h100M0 75h100M25 0v100M50 0v100M75 0v100"/></g><g fill="#99f4b2"><rect x="1029" y="149" width="25" height="25"/><rect x="1054" y="174" width="25" height="25"/><rect x="1079" y="149" width="25" height="25"/></g><rect x="752" y="205" width="124" height="11" rx="5" fill="#99f4b2"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">FineTuneLLM</title><desc id="desc">A technical illustration of low-rank adaptation: frozen base weights plus trainable A and B matrices, with custom datasets and local GGUF chat as distinct workflows.</desc>
+<rect width="1200" height="300" rx="10" fill="#19241f"/>
+<path d="M0 0H1200V94H0Z" fill="#e8ecdc"/>
+<g font-family="sans-serif"><text x="29" y="57" font-size="49" font-weight="bold" fill="#213227">FineTuneLLM</text><text x="1167" y="39" text-anchor="end" font-size="21" font-weight="bold" fill="#25392d">Local GGUF chat</text><text x="1167" y="67" text-anchor="end" font-size="19" fill="#42644b">Custom-data Phi-2 / LoRA training</text></g>
+<g font-family="monospace" font-size="15" fill="#c8e5ce">
+<rect x="22" y="118" width="248" height="150" rx="8" fill="#101813" stroke="#65816d"/>
+<text x="37" y="141" fill="#8fd29d">TRAINING DATA</text>
+<text x="37" y="168">{ "instruction": ...</text><text x="47" y="192">"output": ... }</text><path d="M37 204H251" stroke="#507561"/><text x="37" y="229">Google Colab</text><text x="37" y="251" fill="#f2c872">Train adapters only</text>
+<path d="M270 195H330L322 188M330 195 322 202" stroke="#c8e5ce" stroke-width="2" fill="none"/>
+<text x="345" y="130" font-size="17" fill="#8fd29d">W₀x + BAx</text>
+<g transform="translate(345 144)"><rect width="108" height="100" rx="5" fill="#32493d" stroke="#8cb29a"/><path d="M0 25H108M0 50H108M0 75H108M27 0V100M54 0V100M81 0V100" stroke="#8cb29a" stroke-width="1.2"/><text x="54" y="119" text-anchor="middle">Frozen W₀</text></g>
+<text x="477" y="203" font-size="35">+</text>
+<g transform="translate(520 144)"><rect width="46" height="100" rx="4" fill="#f2c872"/><path d="M0 25H46M0 50H46M0 75H46M23 0V100" stroke="#8b672d"/><text x="23" y="119" text-anchor="middle" fill="#f2c872">B</text></g>
+<g transform="translate(581 171)"><rect width="112" height="46" rx="4" fill="#f2c872"/><path d="M28 0V46M56 0V46M84 0V46M0 23H112" stroke="#8b672d"/><text x="56" y="92" text-anchor="middle" fill="#f2c872">A</text></g>
+<text x="724" y="205" font-size="19" fill="#f2c872">adapter</text>
+<rect x="834" y="118" width="343" height="150" rx="9" fill="#101813" stroke="#65816d"/>
+<text x="852" y="143" fill="#8fd29d">LOCAL INFERENCE</text>
+<path d="M852 153H1159" stroke="#36543f"/>
+<text x="852" y="180">&gt; Load a GGUF model</text><text x="852" y="204">&gt; Stream chat tokens</text><text x="852" y="228">&gt; Save chat history</text><rect x="852" y="240" width="9" height="13" fill="#8fd29d"/>
+</g>
+<text x="687" y="285" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#a6bfaa">Conceptual matrix diagram, not training metrics</text>
+</svg>
