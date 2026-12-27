@@ -1,23 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">FineTuneLLM</title><desc id="desc">A technical illustration of low-rank adaptation: frozen base weights plus trainable A and B matrices, with custom datasets and local GGUF chat as distinct workflows.</desc>
-<rect width="1200" height="300" rx="10" fill="#19241f"/>
-<path d="M0 0H1200V94H0Z" fill="#e8ecdc"/>
-<g font-family="sans-serif"><text x="29" y="57" font-size="49" font-weight="bold" fill="#213227">FineTuneLLM</text><text x="1167" y="39" text-anchor="end" font-size="21" font-weight="bold" fill="#25392d">Local GGUF chat</text><text x="1167" y="67" text-anchor="end" font-size="19" fill="#42644b">Custom-data Phi-2 / LoRA training</text></g>
-<g font-family="monospace" font-size="15" fill="#c8e5ce">
-<rect x="22" y="118" width="248" height="150" rx="8" fill="#101813" stroke="#65816d"/>
-<text x="37" y="141" fill="#8fd29d">TRAINING DATA</text>
-<text x="37" y="168">{ "instruction": ...</text><text x="47" y="192">"output": ... }</text><path d="M37 204H251" stroke="#507561"/><text x="37" y="229">Google Colab</text><text x="37" y="251" fill="#f2c872">Train adapters only</text>
-<path d="M270 195H330L322 188M330 195 322 202" stroke="#c8e5ce" stroke-width="2" fill="none"/>
-<text x="345" y="130" font-size="17" fill="#8fd29d">W₀x + BAx</text>
-<g transform="translate(345 144)"><rect width="108" height="100" rx="5" fill="#32493d" stroke="#8cb29a"/><path d="M0 25H108M0 50H108M0 75H108M27 0V100M54 0V100M81 0V100" stroke="#8cb29a" stroke-width="1.2"/><text x="54" y="119" text-anchor="middle">Frozen W₀</text></g>
-<text x="477" y="203" font-size="35">+</text>
-<g transform="translate(520 144)"><rect width="46" height="100" rx="4" fill="#f2c872"/><path d="M0 25H46M0 50H46M0 75H46M23 0V100" stroke="#8b672d"/><text x="23" y="119" text-anchor="middle" fill="#f2c872">B</text></g>
-<g transform="translate(581 171)"><rect width="112" height="46" rx="4" fill="#f2c872"/><path d="M28 0V46M56 0V46M84 0V46M0 23H112" stroke="#8b672d"/><text x="56" y="92" text-anchor="middle" fill="#f2c872">A</text></g>
-<text x="724" y="205" font-size="19" fill="#f2c872">adapter</text>
-<rect x="834" y="118" width="343" height="150" rx="9" fill="#101813" stroke="#65816d"/>
-<text x="852" y="143" fill="#8fd29d">LOCAL INFERENCE</text>
-<path d="M852 153H1159" stroke="#36543f"/>
-<text x="852" y="180">&gt; Load a GGUF model</text><text x="852" y="204">&gt; Stream chat tokens</text><text x="852" y="228">&gt; Save chat history</text><rect x="852" y="240" width="9" height="13" fill="#8fd29d"/>
+<title id="title">FineTuneLLM</title><desc id="desc">A sculptural stack of dark model-weight layers is fitted with a single bright lime-green adaptation layer.</desc>
+<defs><linearGradient id="slab" x2="0" y2="1"><stop stop-color="#343b34"/><stop offset="1" stop-color="#181e18"/></linearGradient><linearGradient id="adapter" x2=".8" y2="1"><stop stop-color="#d7ffb3"/><stop offset=".37" stop-color="#a6e873"/><stop offset="1" stop-color="#41a43c"/></linearGradient><radialGradient id="light"><stop stop-color="#71c957" stop-opacity=".36"/><stop offset="1" stop-color="#71c957" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="300" rx="16" fill="#111"/>
+<ellipse cx="230" cy="154" rx="259" ry="187" fill="url(#light)"/>
+<g transform="translate(251 148) scale(.93)">
+<ellipse cy="116" rx="182" ry="25" fill="#050905"/>
+<path d="M-177 44 0-34 177 44 0 122Z" fill="#242e26" stroke="#68736a" stroke-width="2"/>
+<path d="M-177 44V65L0 145 177 65V44L0 122Z" fill="#141914" stroke="#49564a" stroke-width="2"/>
+<path d="M-177 5 0-73 177 5 0 83Z" fill="url(#slab)" stroke="#68736a" stroke-width="2"/>
+<path d="M-177 5V26L0 105 177 26V5L0 83Z" fill="#202a20" stroke="#49564a" stroke-width="2"/>
+<path d="M-177-33 0-111 177-33 0 45Z" fill="url(#slab)" stroke="#94a192" stroke-width="2"/>
+<path d="M-177-33V-12L0 67 177-12V-33L0 45Z" fill="#283b29" stroke="#6b866c" stroke-width="2"/>
+<g stroke="#95a49a" stroke-opacity=".55" fill="none" stroke-width="1.5"><path d="M-132-53 45 25M-88-72 89 6M-44-92 133-14M-132-14 45-92M-88 6 89-72M-44 25 133-53"/></g>
+<g transform="translate(0 -46)"><path d="M-109-33 0-81 109-33 0 15Z" fill="url(#adapter)" stroke="#e0ffd2" stroke-width="2.5"/><path d="M-109-33V-22L0 26 109-22V-33L0 15Z" fill="#3e9f3e" stroke="#b8ff87" stroke-width="1.5"/><path d="M-73-49 36-1M-36-65 73-17M-73-17 36-65M-36-1 73-49" fill="none" stroke="#3f8b3a" stroke-width="1.8" opacity=".75"/></g>
+<path d="M-90-38-90-67M90-38V-67" stroke="#a7f087" stroke-dasharray="3 5" stroke-width="1.8" opacity=".8"/>
 </g>
-<text x="687" y="285" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#a6bfaa">Conceptual matrix diagram, not training metrics</text>
+<text x="483" y="155" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="bold" letter-spacing="-4" fill="#f4faf3">FineTune<tspan fill="#a5f078">LLM</tspan></text>
+<text x="488" y="204" font-family="sans-serif" font-size="26" fill="#a7b9a5">Adapt your model. Make it yours.</text>
 </svg>
