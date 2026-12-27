@@ -1,4 +1,6 @@
-<h1 align="center">FineTuneLLM</h1>
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="FineTuneLLM — Local chat • LoRA fine-tuning">
+</h1>
 
 <p align="center">
   <strong>Terminal Style Chat Interface with Fine-Tuning Capabilities</strong>
