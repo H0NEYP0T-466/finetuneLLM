@@ -1,20 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">FineTuneLLM</title><desc id="desc">A sculptural stack of dark model-weight layers is fitted with a single bright lime-green adaptation layer.</desc>
-<defs><linearGradient id="slab" x2="0" y2="1"><stop stop-color="#343b34"/><stop offset="1" stop-color="#181e18"/></linearGradient><linearGradient id="adapter" x2=".8" y2="1"><stop stop-color="#d7ffb3"/><stop offset=".37" stop-color="#a6e873"/><stop offset="1" stop-color="#41a43c"/></linearGradient><radialGradient id="light"><stop stop-color="#71c957" stop-opacity=".36"/><stop offset="1" stop-color="#71c957" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="300" rx="16" fill="#111"/>
-<ellipse cx="230" cy="154" rx="259" ry="187" fill="url(#light)"/>
-<g transform="translate(251 148) scale(.93)">
-<ellipse cy="116" rx="182" ry="25" fill="#050905"/>
-<path d="M-177 44 0-34 177 44 0 122Z" fill="#242e26" stroke="#68736a" stroke-width="2"/>
-<path d="M-177 44V65L0 145 177 65V44L0 122Z" fill="#141914" stroke="#49564a" stroke-width="2"/>
-<path d="M-177 5 0-73 177 5 0 83Z" fill="url(#slab)" stroke="#68736a" stroke-width="2"/>
-<path d="M-177 5V26L0 105 177 26V5L0 83Z" fill="#202a20" stroke="#49564a" stroke-width="2"/>
-<path d="M-177-33 0-111 177-33 0 45Z" fill="url(#slab)" stroke="#94a192" stroke-width="2"/>
-<path d="M-177-33V-12L0 67 177-12V-33L0 45Z" fill="#283b29" stroke="#6b866c" stroke-width="2"/>
-<g stroke="#95a49a" stroke-opacity=".55" fill="none" stroke-width="1.5"><path d="M-132-53 45 25M-88-72 89 6M-44-92 133-14M-132-14 45-92M-88 6 89-72M-44 25 133-53"/></g>
-<g transform="translate(0 -46)"><path d="M-109-33 0-81 109-33 0 15Z" fill="url(#adapter)" stroke="#e0ffd2" stroke-width="2.5"/><path d="M-109-33V-22L0 26 109-22V-33L0 15Z" fill="#3e9f3e" stroke="#b8ff87" stroke-width="1.5"/><path d="M-73-49 36-1M-36-65 73-17M-73-17 36-65M-36-1 73-49" fill="none" stroke="#3f8b3a" stroke-width="1.8" opacity=".75"/></g>
-<path d="M-90-38-90-67M90-38V-67" stroke="#a7f087" stroke-dasharray="3 5" stroke-width="1.8" opacity=".8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>FineTuneLLM</title><desc>A frozen weight matrix plus a low-rank update made from two narrow matrices.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path stroke="#101417" stroke-width="5" d="M0 24V0H24" fill="none"/></pattern></defs>
+<path fill="#101417" d="M0 0h1200v300H0z"/>
+<g font-family="monospace">
+<text x="45" y="142" font-size="83" font-weight="bold" fill="white">FineTune<tspan fill="#b9ee6a">LLM</tspan></text>
+<text x="50" y="210" fill="#b6c8ce" font-size="29">Local chat and LoRA tuning</text>
 </g>
-<text x="483" y="155" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="bold" letter-spacing="-4" fill="#f4faf3">FineTune<tspan fill="#a5f078">LLM</tspan></text>
-<text x="488" y="204" font-family="sans-serif" font-size="26" fill="#a7b9a5">Adapt your model. Make it yours.</text>
-</svg>
+<g transform="translate(626 54)">
+<rect width="192" height="192" fill="#7b929d"/>
+<path fill="#b9ee6a" d="M264 0h48v192h-48zM336 72h192v48H336z"/>
+<path fill="url(#grid)" d="M0 0h528v192H0z"/>
+<path stroke="white" stroke-width="6" d="M208 96h40m-20-20v40"/>
+<circle cx="324" cy="96" r="4" fill="white"/></g></svg>
